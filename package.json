@@ -1,0 +1,18 @@
+{
+  "name": "godforge",
+  "version": "1.0.0",
+  "description": "First-person anime fantasy blacksmith simulator",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/cinzel-decorative": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  }
+}
